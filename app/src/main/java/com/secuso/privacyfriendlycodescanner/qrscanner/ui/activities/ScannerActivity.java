@@ -265,8 +265,6 @@ public class ScannerActivity extends BaseActivity implements NavigationView.OnNa
     }
 
     private void initScan() {
-        showCameraPermissionRequirement(false);
-
         Window window = getWindow();
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         Intent intent = getIntent();
@@ -279,10 +277,9 @@ public class ScannerActivity extends BaseActivity implements NavigationView.OnNa
         Collection<BarcodeFormat> formats = Arrays.asList(BarcodeFormat.QR_CODE, BarcodeFormat.CODE_39);
         barcodeScannerView.getBarcodeView().setDecoderFactory(new DefaultDecoderFactory(formats));
         barcodeScannerView.initializeFromIntent(intent);
+        barcodeScannerView.getCameraSettings().setContinuousFocusEnabled(true);
         barcodeScannerView.decodeSingle(callback);
-        if (Boolean.FALSE.equals(viewModel.isProcessingScan().getValue())) {
-            barcodeScannerView.resume();
-        }
+        showCameraPermissionRequirement(false);
     }
 
     @Override
