@@ -4,7 +4,7 @@
     <string name="settings">Ajustes</string>
     <string name="help">Ayuda</string>
     <string name="app_name">Escáner QR</string>
-    <string name="navigation_drawer_open">Abrir menú de navegación</string>
+    <string name="navigation_drawer_open">Abrir panel de navegación</string>
     <string name="qr_scanner">Escáner QR</string>
     <string name="title_activity_history">Historial</string>
     <string name="title_activity_settings">Ajustes</string>
@@ -18,7 +18,7 @@
     <string name="slide2_heading">¿Cuáles son las características?</string>
     <string name="text_slide2">Con esta aplicación puedes escanear y crear códigos QR.</string>
     <string name="slide3_heading">Más funciones</string>
-    <string name="skip">Omitir</string>
+    <string name="skip">Saltar</string>
     <string name="next">Siguiente</string>
     <string name="help_">Ayuda</string>
     <string name="tutorial">Tutorial</string>
@@ -98,7 +98,7 @@
     <string name="help_permission1_description">La aplicación requiere el permiso de la cámara para escanear códigos de barras y códigos QR.</string>
     <string name="help_permission_answer">La aplicación requiere el permiso de la cámara para escanear códigos de barras y códigos QR. También necesita permiso para acceder al almacenamiento, lo que permite escanear códigos desde tus imágenes o guardar en ellas los códigos generados.</string>
     <string name="pref_title_enable_history">Habilitar el historial</string>
-    <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+    <string name="navigation_drawer_close">Cerrar panel de navegación</string>
     <string name="title_activity_qrscanner">Escáner QR</string>
     <string name="QRScanner">Escáner QR</string>
     <string name="slide1_text">Bienvenido a Privacy Friendly QR Scanner. Este tutorial abarcará lo más importante que necesita saber.</string>
@@ -171,7 +171,7 @@
 \nPor lo tanto, se recomienda <b>verificar</b> si el siguiente enlace es el que esperaba:</string>
     <string name="delete_history">¿Quiere borrar el historial?</string>
     <string name="Scan_qr">Escanear</string>
-    <string name="okay">Ok</string>
+    <string name="okay">Aceptar</string>
     <string name="generate">generar</string>
     <string name="save_to_history">Guardar en el historial</string>
     <string name="zip_code">Código postal</string>
